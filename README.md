@@ -33,7 +33,7 @@
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&theme=dark&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 
-![GauYd's GitHub stats](https://github-readme-stats.vercel.app/api?username=GauYd&show_icons=true&theme=dark)
+![GauYd's GitHub stats](https://github-stats-extended.vercel.app/api?username=GauYd&show_icons=true&theme=dark)
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=GauYd&theme=dark)](https://github.com/GauYd/github-readme-streak-stats)
 
